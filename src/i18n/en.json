@@ -1,6 +1,6 @@
 {
   "PLUGIN": {
-    "NAME": "Dashboard"
+    "NAME": "Goal Dashboard"
   },
   "HEADER_BTN": "Dashboard",
   "OPEN_DASHBOARD": "Open goal dashboard",

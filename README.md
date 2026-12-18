@@ -1,4 +1,4 @@
-# Dashboard for Super Productivity
+# Goal Dashboard for Super Productivity
 
 A [Super Productivity](https://super-productivity.com) plugin (v20+) that adds a goal progress dashboard
 and makes it your home screen. Treat each project as a goal and look at one goal at a time: how far along it is,
@@ -31,7 +31,7 @@ English, light (demo data):
 
 ## Install
 
-1. Get the ZIP: [`release/aim-dashboard-1.3.0.zip`](https://github.com/riverandeye/super-productivity-dashboard/raw/main/release/aim-dashboard-1.3.0.zip)
+1. Get the ZIP: [`release/aim-dashboard-1.3.1.zip`](https://github.com/riverandeye/super-productivity-dashboard/raw/main/release/aim-dashboard-1.3.1.zip)
    (or build it with `npm run build`; only Node and the system `zip` command are needed).
 2. In the app, open **Settings → Plugins → Install Plugin** (Choose Plugin File) and pick the ZIP.
 3. Confirm the install warning, then **turn the plugin on** with its switch in the plugin list (uploaded plugins

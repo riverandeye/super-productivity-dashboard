@@ -1,6 +1,6 @@
 {
   "PLUGIN": {
-    "NAME": "대시보드"
+    "NAME": "목표 대시보드"
   },
   "HEADER_BTN": "대시보드",
   "OPEN_DASHBOARD": "목표 대시보드 열기",
